@@ -7,7 +7,7 @@ import time
 
 import tabulate
 import torch
-import torch.nn.functional as F  # 新增导入
+import torch.nn.functional as F  
 from util.util import makedirs, log_cfg, able, log_msg, get_log_terms, update_log_term
 from util.net import trans_state_dict, print_networks, get_timepc, reduce_tensor
 from util.net import get_loss_scaler, get_autocast, distribute_bn
